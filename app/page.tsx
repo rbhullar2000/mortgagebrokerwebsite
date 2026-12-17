@@ -205,8 +205,8 @@ export default function HomePage() {
       icon: <Home className="h-6 w-6 text-[#1D2D44]" />,
       title: "Home Equity and Reverse Mortgages",
       description:
-        "Reverse mortgages, HELOCs and using your home to pay for care.",
-      link: "/paying-for-care",
+        "Reverse mortgages, HELOCs and using your home in retirement.",
+      link: "/home-equity",
     },
     {
       icon: <Users className="h-6 w-6 text-[#1D2D44]" />,
