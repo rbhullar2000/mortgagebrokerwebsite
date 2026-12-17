@@ -13,10 +13,10 @@ declare global {
 // ── Market rates — update these periodically ─────────────────────────────────
 const MARKET_RATES: Record<string, number> = {
   fixed_1: 4.74,
-  fixed_2: 4.24,
-  fixed_3: 3.84,
-  fixed_5: 3.94,
-  variable: 3.30,
+  fixed_2: 5.09,
+  fixed_3: 4.54,
+  fixed_5: 4.39,
+  variable: 3.90,
 };
 
 const RATE_LABELS: Record<string, string> = {
