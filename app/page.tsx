@@ -14,6 +14,10 @@ import {
   SearchCheck,
   Building2,
   RefreshCw,
+  Home,
+  HeartHandshake,
+  Phone,
+  Mail,
 } from "lucide-react"
 import Link from "next/link"
 import { ContactForm } from "@/components/contact-form"
@@ -198,10 +202,11 @@ export default function HomePage() {
 
   const services = [
     {
-      icon: <Calculator className="h-6 w-6 text-[#1D2D44]" />,
-      title: "Investment",
-      description: "Rental and portfolio financing.",
-      link: "/investment",
+      icon: <Home className="h-6 w-6 text-[#1D2D44]" />,
+      title: "Home Equity and Reverse Mortgages",
+      description:
+        "Reverse mortgages, HELOCs and using your home to pay for care.",
+      link: "/paying-for-care",
     },
     {
       icon: <Users className="h-6 w-6 text-[#1D2D44]" />,
@@ -227,7 +232,17 @@ export default function HomePage() {
       description: "Flexible income solutions.",
       link: "/self-employed",
     },
+    {
+      icon: <Calculator className="h-6 w-6 text-[#1D2D44]" />,
+      title: "Investment",
+      description: "Rental and portfolio financing.",
+      link: "/investment",
+    },
   ]
+
+  const phoneDisplay = "778-889-7964"
+  const phoneHref = "tel:+17788897964"
+  const email = "info@bcmortgageteam.com"
 
   const credentials = [
     "Licensed Mortgage Broker with BRX Mortgage Inc.",
@@ -263,25 +278,14 @@ export default function HomePage() {
       className="text-[2.25rem] font-bold leading-[1.08] text-white"
       style={{ textShadow: "0 1px 3px rgba(0,0,0,0.85), 0 3px 18px rgba(0,0,0,0.6)" }}
     >
-      Mortgage Strategy
+      Mortgage and home equity advice
       <br />
       <span
         className="text-[#E3B84A]"
         style={{ textShadow: "0 1px 3px rgba(0,0,0,0.9), 0 3px 16px rgba(0,0,0,0.7)" }}
       >
-      Built on
-         </span>
-      <br />
-      
-        Investment Analysis.
-      <br />
-      <span
-        className="text-[#E3B84A]"
-        style={{ textShadow: "0 1px 3px rgba(0,0,0,0.9), 0 3px 16px rgba(0,0,0,0.7)" }}
-      >
-      Let's run the numbers.
-         </span>
-      <br />
+        for BC homeowners and their families.
+      </span>
     </h1>
   </div>
          <div className="mt-auto">
@@ -302,6 +306,23 @@ export default function HomePage() {
             </div>
 */}
             <div className="flex flex-col items-center gap-3">
+              <div className="flex w-full max-w-[340px] flex-col gap-2">
+                <a
+                  href={phoneHref}
+                  className="flex h-12 items-center justify-center gap-2 rounded-xl bg-[#C79A2B] text-[16px] font-semibold text-white shadow-xl ring-1 ring-white/40 hover:bg-[#D4AF37]"
+                >
+                  <Phone aria-hidden="true" className="h-5 w-5" />
+                  Call {phoneDisplay}
+                </a>
+                <a
+                  href={`mailto:${email}`}
+                  className="flex h-11 items-center justify-center gap-2 rounded-xl border border-white/60 bg-white/85 text-[14px] font-semibold text-[#1D2D44] backdrop-blur-md hover:bg-white"
+                >
+                  <Mail aria-hidden="true" className="h-4 w-4" />
+                  {email}
+                </a>
+              </div>
+
               <p className="inline-block rounded-full border border-white/40 bg-white/70 px-4 py-1.5 text-center text-[11px] font-semibold text-[#1D2D44] backdrop-blur-md">
                 Serving BC • Greater Vancouver • Fraser Valley • Okanagan
               </p>
@@ -321,33 +342,39 @@ export default function HomePage() {
             </Badge>
 
             <h1
-              className="mb-6 text-5xl font-bold leading-tight text-[#1D2D44] lg:text-7xl"
+              className="mb-6 text-5xl font-bold leading-tight text-[#1D2D44] lg:text-6xl"
               style={{
                // textShadow: "0 1px 12px rgba(255,255,255,0.45)",
               }}
             >
-              Mortgage Strategy
+              Mortgage and home equity advice
               <br />
-              <span className="text-[#C79A2B]">Built on</span>
-              <br />
-              Investment Analysis.
-              <br />
-      <span
-        className="text-[#E3B84A]"
-        style={{ textShadow: "0 1px 3px rgba(0,0,0,0.9), 0 3px 16px rgba(0,0,0,0.7)" }}
-      >
-      Let's run the numbers.
-         </span>
-      <br />
-              <br />
-              <br />
-              <br />
+              <span className="text-[#C79A2B]">
+                for BC homeowners and their families.
+              </span>
             </h1>
 
-            <div className="mb-8">
+            <div className="mb-8 flex flex-col items-start gap-3">
               <p className="inline-block rounded-full bg-white/80 px-4 py-1.5 text-sm font-semibold text-[#1D2D44] backdrop-blur-sm">
                 Serving BC — Greater Vancouver, Fraser Valley &amp; the Okanagan
               </p>
+
+              <div className="flex flex-wrap gap-3">
+                <a
+                  href={phoneHref}
+                  className="flex h-12 items-center gap-2 rounded-xl bg-[#C79A2B] px-6 text-base font-semibold text-white shadow-xl hover:bg-[#D4AF37]"
+                >
+                  <Phone aria-hidden="true" className="h-5 w-5" />
+                  Call {phoneDisplay}
+                </a>
+                <a
+                  href={`mailto:${email}`}
+                  className="flex h-12 items-center gap-2 rounded-xl border border-[#1D2D44]/15 bg-white/90 px-6 text-base font-semibold text-[#1D2D44] shadow-xl backdrop-blur-sm hover:bg-white"
+                >
+                  <Mail aria-hidden="true" className="h-5 w-5" />
+                  {email}
+                </a>
+              </div>
             </div>
 
             <div className="mb-7 flex w-full max-w-2xl flex-col gap-4 sm:flex-row">
@@ -401,6 +428,45 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ── Paying for Care Guide ── */}
+      <section id="paying-for-care" className="bg-[#1D2D44] py-10 lg:py-14">
+        <div className="container mx-auto px-4">
+          <div className="mx-auto flex max-w-5xl flex-col items-start gap-6 lg:flex-row lg:items-center lg:gap-10">
+            <div className="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-2xl bg-[#C79A2B]">
+              <HeartHandshake aria-hidden="true" className="h-7 w-7 text-white" />
+            </div>
+
+            <div className="flex-1">
+              <Badge className="mb-3 bg-white/10 text-[10px] uppercase tracking-[0.16em] text-[#E6C86A] hover:bg-white/10 sm:text-xs">
+                Free Guide · Updated for 2027
+              </Badge>
+
+              <h2 className="mb-3 text-2xl font-bold text-white lg:text-3xl">
+                Helping your parents pay for care?
+              </h2>
+
+              <p className="text-sm leading-relaxed text-gray-200 sm:text-base lg:text-lg">
+                A plain-language guide to paying for home care, assisted living
+                and long-term care in BC: health authority programs, tax
+                credits, income benefits, veterans&apos; and insurance coverage,
+                and the pros and cons of using the family home.
+              </p>
+            </div>
+
+            <Button
+              size="lg"
+              className="h-12 w-full flex-shrink-0 bg-[#C79A2B] px-8 text-base font-semibold text-white shadow-xl hover:bg-[#D4AF37] sm:w-auto"
+              asChild
+            >
+              <Link href="/paying-for-care">
+                Read the free guide
+                <ArrowRight aria-hidden="true" className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+          </div>
+        </div>
+      </section>
+
  {/* ── Lenders ── */}
       <section
         id="lenders"
@@ -439,6 +505,130 @@ export default function HomePage() {
 
 
       
+
+
+
+     {/* ── Services ── */}
+<section id="services" className="bg-white py-8 lg:py-10">
+  <div className="container mx-auto px-4">
+    <div className="mb-6 text-center">
+      <h2 className="mb-2 text-2xl font-bold text-[#1D2D44] lg:text-3xl">
+        Mortgage Services
+      </h2>
+
+      <p className="mx-auto max-w-3xl text-sm text-gray-600 sm:text-base">
+        Support for purchases, renewals, refinances, investments, and
+        self-employed borrowers.
+      </p>
+    </div>
+
+    <div className="mx-auto grid max-w-6xl grid-cols-2 gap-3 lg:grid-cols-3">
+      {services.map((service) => (
+        <Link
+          key={service.title}
+          href={service.link}
+          className="group rounded-xl border border-gray-200 bg-white p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#C79A2B] hover:shadow-md"
+        >
+          <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-[#F4F6F8]">
+            {service.icon}
+          </div>
+
+          <h3 className="text-base font-bold text-[#1D2D44]">
+            {service.title}
+          </h3>
+
+          <div className="mt-3 flex items-center text-xs font-semibold text-[#C79A2B]">
+            Learn more
+            <ArrowRight className="ml-1.5 h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
+          </div>
+        </Link>
+      ))}
+    </div>
+  </div>
+</section>
+
+      {/* ── About ── */}  
+      <section id="about" className="bg-[#F4F6F8] py-10 lg:py-16">
+        <div className="container mx-auto px-4">
+          <div className="grid items-center gap-8 lg:grid-cols-2">
+            <div className="order-1 lg:order-2">
+              <Badge className="mb-3 bg-white text-xs text-[#032133] hover:bg-white lg:mb-4">
+                BC Mortgage Team
+              </Badge>
+
+              <h2 className="mb-2 text-xl font-bold text-[#1D2D44]">
+  Rob Bhullar — Mortgage Broker
+</h2>
+
+<p className="mb-4 text-base font-medium text-[#1D2D44] lg:mb-5">
+  Your primary point of contact, licensed with BRX Mortgage Inc.
+</p>
+
+              <p className="mb-5 text-sm leading-relaxed text-gray-600">
+                Over 20 years in finance — evaluating risk, valuation, and long-term outcomes — before bringing that same discipline to how people finance their homes and investment properties. Most advice starts and ends with the rate. we start with the analysis: how the mortgage is structured, what it does to your cash flow and qualifying, and how it fits the financial outcome you're actually working toward.
+
+Work with investors, homeowners, and first-time buyers who want their mortgage treated as a financial decision, not just a transaction.
+
+              </p>
+
+              <div className="mb-6 space-y-3">
+                {credentials.map((item) => (
+                  <div key={item} className="flex items-start">
+                    <div className="mr-3 mt-[8px] h-1.5 w-1.5 flex-shrink-0 rounded-full bg-[#032133]" />
+
+                    <span className="text-sm leading-relaxed text-gray-700">
+                      {item}
+                    </span>
+                  </div>
+                ))}
+              </div>
+
+              <div className="mb-8 grid grid-cols-3 items-center gap-4 text-center lg:gap-5">
+                <div className="flex flex-col items-center justify-center">
+                  <div className="text-2xl font-bold text-[#D4AF37]">
+                    20+ years
+                  </div>
+
+                  <div className="text-xs text-gray-600">
+                    in Financial Industry
+                  </div>
+                </div>
+
+                <div className="flex items-center justify-center">
+                  <Image
+                    src="/BCmortgageteamlogo.jpeg"
+                    alt="BC Mortgage Team"
+                    width={96}
+                    height={72}
+                    className="h-auto w-20 object-contain"
+                  />
+                </div>
+
+                <div className="flex items-center justify-center">
+                  <Image
+                    src="/BRX_brand_black.png"
+                    alt="BRX Mortgage"
+                    width={96}
+                    height={72}
+                    className="h-auto w-20 object-contain"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div className="order-2 lg:order-1">
+              <Image
+                src="/headshot.png"
+                alt="Rob Bhullar - Licensed Mortgage Advisor"
+                width={384}
+                height={500}
+                className="mx-auto h-auto w-64 rounded-2xl shadow-2xl sm:w-80 lg:w-96"
+              />
+            </div>
+          </div>
+        </div>
+      </section>   
+
       {/* ── Mortgage Analysis Centre ── */}
 <section
   id="mortgage-analysis-centre"
@@ -590,129 +780,6 @@ export default function HomePage() {
   </div>
 </section>
 
-
-
-     {/* ── Services ── */}
-<section id="services" className="bg-white py-8 lg:py-10">
-  <div className="container mx-auto px-4">
-    <div className="mb-6 text-center">
-      <h2 className="mb-2 text-2xl font-bold text-[#1D2D44] lg:text-3xl">
-        Mortgage Services
-      </h2>
-
-      <p className="mx-auto max-w-3xl text-sm text-gray-600 sm:text-base">
-        Support for purchases, renewals, refinances, investments, and
-        self-employed borrowers.
-      </p>
-    </div>
-
-    <div className="mx-auto grid max-w-6xl grid-cols-2 gap-3 lg:grid-cols-5">
-      {services.map((service) => (
-        <Link
-          key={service.title}
-          href={service.link}
-          className="group rounded-xl border border-gray-200 bg-white p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#C79A2B] hover:shadow-md"
-        >
-          <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-[#F4F6F8]">
-            {service.icon}
-          </div>
-
-          <h3 className="text-base font-bold text-[#1D2D44]">
-            {service.title}
-          </h3>
-
-          <div className="mt-3 flex items-center text-xs font-semibold text-[#C79A2B]">
-            Learn more
-            <ArrowRight className="ml-1.5 h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
-          </div>
-        </Link>
-      ))}
-    </div>
-  </div>
-</section>
-
-      {/* ── About ── */}  
-      <section id="about" className="bg-[#F4F6F8] py-10 lg:py-16">
-        <div className="container mx-auto px-4">
-          <div className="grid items-center gap-8 lg:grid-cols-2">
-            <div className="order-1 lg:order-2">
-              <Badge className="mb-3 bg-white text-xs text-[#032133] hover:bg-white lg:mb-4">
-                BC Mortgage Team
-              </Badge>
-
-              <h2 className="mb-2 text-xl font-bold text-[#1D2D44]">
-  Rob Bhullar — Mortgage Broker
-</h2>
-
-<p className="mb-4 text-base font-medium text-[#1D2D44] lg:mb-5">
-  Your primary point of contact, licensed with BRX Mortgage Inc.
-</p>
-
-              <p className="mb-5 text-sm leading-relaxed text-gray-600">
-                Over 20 years in finance — evaluating risk, valuation, and long-term outcomes — before bringing that same discipline to how people finance their homes and investment properties. Most advice starts and ends with the rate. we start with the analysis: how the mortgage is structured, what it does to your cash flow and qualifying, and how it fits the financial outcome you're actually working toward.
-
-Work with investors, homeowners, and first-time buyers who want their mortgage treated as a financial decision, not just a transaction.
-
-              </p>
-
-              <div className="mb-6 space-y-3">
-                {credentials.map((item) => (
-                  <div key={item} className="flex items-start">
-                    <div className="mr-3 mt-[8px] h-1.5 w-1.5 flex-shrink-0 rounded-full bg-[#032133]" />
-
-                    <span className="text-sm leading-relaxed text-gray-700">
-                      {item}
-                    </span>
-                  </div>
-                ))}
-              </div>
-
-              <div className="mb-8 grid grid-cols-3 items-center gap-4 text-center lg:gap-5">
-                <div className="flex flex-col items-center justify-center">
-                  <div className="text-2xl font-bold text-[#D4AF37]">
-                    20+ years
-                  </div>
-
-                  <div className="text-xs text-gray-600">
-                    in Financial Industry
-                  </div>
-                </div>
-
-                <div className="flex items-center justify-center">
-                  <Image
-                    src="/BCmortgageteamlogo.jpeg"
-                    alt="BC Mortgage Team"
-                    width={96}
-                    height={72}
-                    className="h-auto w-20 object-contain"
-                  />
-                </div>
-
-                <div className="flex items-center justify-center">
-                  <Image
-                    src="/BRX_brand_black.png"
-                    alt="BRX Mortgage"
-                    width={96}
-                    height={72}
-                    className="h-auto w-20 object-contain"
-                  />
-                </div>
-              </div>
-            </div>
-
-            <div className="order-2 lg:order-1">
-              <Image
-                src="/headshot.png"
-                alt="Rob Bhullar - Licensed Mortgage Advisor"
-                width={384}
-                height={500}
-                className="mx-auto h-auto w-64 rounded-2xl shadow-2xl sm:w-80 lg:w-96"
-              />
-            </div>
-          </div>
-        </div>
-      </section>   
-
       {/* ── Contact ── */}
       <section className="bg-white py-10 lg:py-14">
         <div className="container mx-auto px-4">
@@ -725,6 +792,23 @@ Work with investors, homeowners, and first-time buyers who want their mortgage t
               Contact today for a free consultation, or start your secure
               online application right away.
             </p>
+
+            <div className="mt-5 flex flex-col items-center justify-center gap-3 sm:flex-row">
+              <a
+                href={phoneHref}
+                className="flex h-12 w-full max-w-[340px] items-center justify-center gap-2 rounded-xl bg-[#1D2D44] px-6 text-base font-semibold text-white shadow-md hover:bg-[#263C59] sm:w-auto"
+              >
+                <Phone aria-hidden="true" className="h-5 w-5 text-[#D4AF37]" />
+                {phoneDisplay}
+              </a>
+              <a
+                href={`mailto:${email}`}
+                className="flex h-12 w-full max-w-[340px] items-center justify-center gap-2 rounded-xl border border-gray-300 bg-white px-6 text-base font-semibold text-[#1D2D44] shadow-sm hover:border-[#C79A2B] sm:w-auto"
+              >
+                <Mail aria-hidden="true" className="h-5 w-5 text-[#C79A2B]" />
+                {email}
+              </a>
+            </div>
           </div>
 {/*
           <div className="mx-auto mb-12 max-w-6xl">
