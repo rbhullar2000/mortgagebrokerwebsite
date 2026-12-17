@@ -177,40 +177,40 @@ const contents = [
 
 const steps: Point[] = [
   {
-    label: "Get legal authority in place:",
-    text: "an enduring power of attorney and a representation agreement, while the person can still sign (see Legal planning).",
+    label: "Establish legal authority:",
+    text: "ensure an enduring power of attorney and a representation agreement are signed while the person still has the capacity to make them (see Legal planning).",
   },
   {
-    label: "File every tax return,",
-    text: "including back years, so GIS, the BC Senior's Supplement and income-based care rates are set correctly.",
+    label: "File all tax returns,",
+    text: "including any outstanding prior years, so that GIS, the BC Senior's Supplement and income-based care rates are calculated correctly.",
   },
   {
-    label: "Call the health authority",
-    text: "for your area (phone numbers under Publicly subsidized care) for a free assessment for home support, day programs, respite and care placement.",
+    label: "Contact the health authority",
+    text: "for the area in which the person lives (telephone numbers are listed under Publicly subsidized care) to request a free assessment for home support, day programs, respite and care placement.",
   },
   {
     label: "Apply for the Disability Tax Credit",
-    text: "(Form T2201) if the person has dementia or another severe, prolonged impairment; ask CRA to adjust up to 10 past years.",
+    text: "(Form T2201) if the person has dementia or another severe and prolonged impairment, and request that CRA reassess up to 10 prior years.",
   },
   {
-    label: "Check for veterans' benefits, insurance and other payers:",
-    text: "VAC, ICBC, WorkSafeBC, workplace or retiree health plans, long-term care policies.",
+    label: "Identify other payers:",
+    text: "Veterans Affairs Canada, ICBC, WorkSafeBC, workplace or retiree health plans, and long-term care insurance policies.",
   },
   {
-    label: "Keep every receipt",
-    text: "for care, equipment and renovations, with the provider's details, for the medical expense, caregiver and home accessibility credits.",
+    label: "Retain all receipts",
+    text: "for care, equipment and renovations, including the provider's details, to support claims for the medical expense, caregiver and home accessibility credits.",
   },
   {
-    label: "Claim the home owner grant every year",
-    text: "and consider property tax deferment if cash is tight.",
+    label: "Claim the home owner grant annually",
+    text: "and consider property tax deferment where cash flow is limited.",
   },
   {
-    label: "Only then consider borrowing against or selling the home,",
-    text: "after comparing the full cost of each option.",
+    label: "Consider borrowing against or selling the home last,",
+    text: "and only after comparing the full cost of each option.",
   },
   {
-    label: "Plan for the next stage:",
-    text: "subsidized assisted living and long-term care have waitlists, so ask about them before they are urgent.",
+    label: "Plan for future care needs:",
+    text: "subsidized assisted living and long-term care are subject to waitlists, so enquire well before a placement becomes urgent.",
   },
 ]
 
@@ -266,7 +266,7 @@ export default function PayingForCarePage() {
             {"Paying for Care in BC: A Family Guide"}
           </h1>
           <p className="max-w-3xl text-base leading-relaxed text-gray-200 lg:text-lg">
-            {"The main ways BC families pay for care for an aging parent or a family member with dementia or a disability: public programs, tax credits, income benefits, insurance, and the family home."}
+            {"This guide outlines the principal ways in which BC families can fund care for an aging parent or a family member living with dementia or a disability: public programs, tax credits, income benefits, insurance and the family home."}
           </p>
           <p className="mt-4 text-sm text-gray-300">{`Last updated: ${lastUpdated}`}</p>
         </div>
@@ -284,19 +284,19 @@ export default function PayingForCarePage() {
               items={[
                 {
                   label: "Who it is for:",
-                  text: "adult children and spouses arranging care in the Lower Mainland (Fraser Health and Vancouver Coastal Health areas).",
+                  text: "adult children and spouses arranging care in the Lower Mainland (Fraser Health and Vancouver Coastal Health regions).",
                 },
                 {
                   label: "Author disclosure:",
-                  text: "Rob Bhullar is a licensed mortgage broker with BRX Mortgage Inc. and owns Wellstone Living Inc., a home care agency.",
+                  text: "Rob Bhullar is a licensed mortgage broker with BRX Mortgage Inc. and owns Wellstone Living Inc., a home care agency. The information here applies whichever broker or care provider you choose.",
                 },
                 {
                   label: "Not advice:",
-                  text: "this is general information, not tax, legal or financial advice. Confirm your situation with the program, an accountant or a lawyer before acting.",
+                  text: "this guide provides general information and does not constitute tax, legal or financial advice. Please confirm your circumstances with the relevant program, an accountant or a lawyer before acting.",
                 },
                 {
                   label: "Dates:",
-                  text: "figures are for 2027 where they have been published, and are labelled with their year. Programs change; each figure links to its official source.",
+                  text: "figures are for 2027 where published and are labelled with the year to which they apply. Programs change; each figure is linked to its official source.",
                 },
               ]}
             />
@@ -327,7 +327,7 @@ export default function PayingForCarePage() {
         <Section
           id="where-to-start"
           title="Where to start"
-          lead="Work through these steps in order; the early ones are free and unlock the later ones."
+          lead="The following steps are listed in recommended order. The early steps are free and often determine eligibility for the later ones."
         >
           <ol className="space-y-3">
             {steps.map((step, i) => (
@@ -347,11 +347,11 @@ export default function PayingForCarePage() {
         <Section
           id="public-care"
           title="Publicly subsidized care"
-          lead="The health authority is the first call for any family: an assessment is free, and what you pay for subsidized care is set by income, not by the cost of care."
+          lead="The health authority should be the first point of contact. Assessments are free, and the cost of subsidized care is based on income rather than on the cost of the care provided."
         >
           <p className="text-base leading-relaxed text-gray-700">
-            <strong className="text-[#1D2D44]">{"How to get assessed:"}</strong>{" "}
-            {"call the home and community care intake line for the health authority where the person lives, or ask a doctor to refer. A community health professional assesses for home support, day programs, respite, assisted living, long-term care and caregiver support. Self-referrals are welcome."}
+            <strong className="text-[#1D2D44]">{"Requesting an assessment:"}</strong>{" "}
+            {"contact the home and community care intake line for the health authority in which the person resides, or request a referral from a physician. A community health professional will assess eligibility for home support, day programs, respite, assisted living, long-term care and caregiver support. Self-referrals are accepted."}
           </p>
 
           <InfoTable
@@ -367,7 +367,7 @@ export default function PayingForCarePage() {
             ]}
           />
           <p className="text-base text-gray-700">
-            {"Not sure which health authority covers an address? Call 8-1-1 (HealthLink BC)."}
+            {"To confirm which health authority serves a given address, call 8-1-1 (HealthLink BC)."}
           </p>
 
           <InfoTable
@@ -382,11 +382,11 @@ export default function PayingForCarePage() {
             ]}
           />
           <p className="text-base leading-relaxed text-gray-700">
-            {"Rates for assisted living and long-term care are reset every January 1. Check the "}
+            {"Rates for assisted living and long-term care are reset each January 1. Current figures are published in the "}
             <A href="https://www2.gov.bc.ca/assets/gov/health-safety/home-community-care/accountability/hcc-policy-manual/hccpm_chapter_7.pdf">
               {"Home and Community Care Policy Manual, chapter 7"}
             </A>
-            {" for the current year's figures."}
+            {"."}
           </p>
           <Points
             items={[
@@ -396,7 +396,7 @@ export default function PayingForCarePage() {
               },
               {
                 label: "Waitlists:",
-                text: "subsidized home support hours and care home beds are limited. Many families combine some subsidized hours with privately paid care.",
+                text: "subsidized home support hours and care home beds are limited, and many families combine subsidized hours with privately funded care.",
               },
             ]}
           />
@@ -406,7 +406,7 @@ export default function PayingForCarePage() {
         <Section
           id="federal-tax"
           title="Federal tax credits"
-          lead="The Disability Tax Credit (DTC) is the key that unlocks most other help, so apply first. Federal non-refundable credits reduce tax at the lowest federal rate (14% from 2026); they only help someone who owes tax, but several can be transferred to a supporting family member."
+          lead="The Disability Tax Credit (DTC) is often required to access other benefits and should be applied for first. Federal non-refundable credits reduce tax at the lowest federal rate (14% from 2026). They benefit only those who owe tax, although several may be transferred to a supporting family member."
         >
           <InfoTable
             headers={["Credit", "2027 amount", "2026 amount", "Who can use it"]}
@@ -414,9 +414,9 @@ export default function PayingForCarePage() {
               ["Disability amount (DTC)", "$10,610", "$10,341", "Person with a severe and prolonged impairment certified on Form T2201; unused amount can transfer to a spouse or supporting relative"],
               ["Canada caregiver amount, infirm dependant 18+", "up to $9,001", "up to $8,773", "Family member supporting a dependent parent, grandparent or other relative; reduced when the dependant's net income is over $21,136 (2027)"],
               ["Canada caregiver amount, infirm spouse or eligible dependant", "$2,812", "$2,740", "Added to the spouse or eligible dependant amount"],
-              ["Medical expense credit threshold", "expenses above the lesser of 3% of net income or $2,966", "$2,890", "Claimed for yourself, your spouse or a dependent relative"],
+              ["Medical expense credit threshold", "expenses above the lesser of 3% of net income or $2,966", "$2,890", "May be claimed for yourself, your spouse or a dependent relative"],
               ["Refundable medical expense supplement", "up to $1,574", "up to $1,534", "Low-income workers with earnings of at least $4,595 (2027)"],
-              ["Age amount", "$9,448 (reduced above $47,639 net income)", "$9,208", "Anyone 65 or older"],
+              ["Age amount", "$9,448 (reduced above $47,639 net income)", "$9,208", "Individuals aged 65 or older"],
               ["Home accessibility credit (HATC)", "up to $20,000 of renovations a year", "same", "Homes of people 65+ or DTC-eligible: ramps, grab bars, walk-in showers"],
             ]}
           />
@@ -430,9 +430,9 @@ export default function PayingForCarePage() {
 
           <p className="text-base leading-relaxed text-gray-700">
             <strong className="text-[#1D2D44]">{"Disability Tax Credit:"}</strong>{" "}
-            {"submit Form T2201 online or on paper; a medical practitioner certifies Part B ("}
+            {"Form T2201 may be submitted online or on paper, with Part B certified by a medical practitioner ("}
             <A href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/how-apply-dtc.html">how to apply</A>
-            {"). You can ask CRA to adjust up to 10 previous years. Use the current version of Form T2201. Companies that charge to file a DTC request are limited by federal law to a fee of $100 or less per request."}
+            {"). CRA may be asked to reassess up to 10 prior years. Use the current version of Form T2201. Federal law limits the fee that companies may charge to file a DTC request to $100 or less per request."}
           </p>
 
           <div>
@@ -443,11 +443,11 @@ export default function PayingForCarePage() {
             </p>
             <Points
               items={[
-                { label: "Part-time attendant care with the DTC:", text: "claim the disability amount and up to $10,000 of attendant wages ($20,000 in the year of death)." },
-                { label: "Full-time attendant at home:", text: "claim the full cost or the disability amount, not both; needs T2201 or a practitioner's certification." },
-                { label: "Nursing home (full-time care):", text: "regular fees are generally claimable, but then no one can claim the disability amount for that person, except that the wage portion can be claimed with the DTC if the home gives a breakdown." },
-                { label: "Retirement home:", text: "only the wage portion for listed services (nursing, housekeeping, meals and similar) if the resident has the DTC; ask the home for a detailed breakdown." },
-                { label: "The attendant", text: "must be 18 or older and cannot be the person's spouse; receipts from an individual must show their SIN." },
+                { label: "Part-time attendant care with the DTC:", text: "the disability amount may be claimed together with up to $10,000 of attendant wages ($20,000 in the year of death)." },
+                { label: "Full-time attendant at home:", text: "either the full cost or the disability amount may be claimed, but not both; Form T2201 or a practitioner's certification is required." },
+                { label: "Nursing home (full-time care):", text: "regular fees are generally eligible; however, the disability amount may then not be claimed for that person, except where only the wage portion is claimed with the DTC using a breakdown provided by the home." },
+                { label: "Retirement home:", text: "only the wage portion for eligible services (such as nursing, housekeeping and meals) may be claimed, and only if the resident has the DTC; request a detailed breakdown from the home." },
+                { label: "The attendant", text: "must be 18 or older and may not be the person's spouse; receipts from an individual must show the attendant's SIN." },
               ]}
             />
           </div>
@@ -458,7 +458,7 @@ export default function PayingForCarePage() {
           </p>
           <p className="text-base leading-relaxed text-gray-700">
             <strong className="text-[#1D2D44]">{"Proposed, not yet law:"}</strong>{" "}
-            {"Budget 2026 (November 2026) proposes simpler documentation for the medical expense credit and an optional $1,000 flat claim for the home accessibility credit, starting with the 2026 tax year. Check status before filing ("}
+            {"Budget 2026 (November 2026) proposes simpler documentation for the medical expense credit and an optional $1,000 flat claim for the home accessibility credit, starting with the 2026 tax year. Confirm the status of these measures before filing ("}
             <A href="https://www.investmentexecutive.com/news/economy/budget-2026/budget-2026s-slew-of-simplified-tax-credit-options/">Investment Executive</A>
             {")."}
           </p>
@@ -489,7 +489,7 @@ export default function PayingForCarePage() {
               },
               {
                 label: "Watch for changes in 2027:",
-                text: "a new BC government took office on November 20, 2026, after the October 24, 2026 election. Its platform promised income tax changes and changes to seniors' programs. Check BC tax pages before filing 2027 returns.",
+                text: "a new BC government took office on November 20, 2026, after the October 24, 2026 election. Its platform included commitments on income tax and seniors' programs. Review current BC tax guidance before filing 2027 returns.",
               },
             ]}
           />
@@ -499,7 +499,7 @@ export default function PayingForCarePage() {
         <Section
           id="income"
           title="Income benefits"
-          lead="Make sure every senior files a tax return every year: GIS, the BC Senior's Supplement and most credits are calculated from it, and GIS recipients pay no client rate for subsidized home support."
+          lead="Every senior should file a tax return each year. GIS, the BC Senior's Supplement and most credits are based on it, and GIS recipients pay no client rate for subsidized home support."
         >
           <InfoTable
             headers={["Benefit", "Maximum monthly amount", "Who it is for"]}
@@ -511,7 +511,7 @@ export default function PayingForCarePage() {
               ["Allowance (60 to 64)", "$1,448.06 (Oct to Dec 2026)", "Low-income spouse of a GIS recipient"],
               ["Allowance for the Survivor (60 to 64)", "$1,726.18 (Oct to Dec 2026)", "Low-income widowed person"],
               ["BC Senior's Supplement", "up to $99.30 single, $220.50 couple", "Automatic top-up for BC GIS or Allowance recipients"],
-              ["CPP retirement pension at 65", "$1,507.65 (2026 maximum); average is far lower", "Based on contributions"],
+              ["CPP retirement pension at 65", "$1,507.65 (2026 maximum); the average pension is considerably lower", "Based on contributions"],
               ["CPP disability benefit", "$1,741.20 (2026 maximum)", "Under 65 and unable to work"],
               ["Canada Disability Benefit", "$204.20 (July 2026 to June 2027)", "Ages 18 to 64 with an approved DTC; income-tested"],
             ]}
@@ -531,9 +531,9 @@ export default function PayingForCarePage() {
           </SourceNote>
           <Points
             items={[
-              { label: "New amounts each quarter:", text: "Service Canada adjusts OAS and GIS every three months and posts CPP maximums each January. Check the links above for the current figures." },
-              { label: "When a spouse moves into care:", text: "couples living apart for health reasons can each be assessed as single for GIS, which often increases the benefit. Tell Service Canada." },
-              { label: "Canada Groceries and Essentials Benefit", text: "(formerly the GST/HST credit): paid quarterly to low-income tax filers; amounts rose 25% from July 2026. Check the exact amount on the CRA site." },
+              { label: "Quarterly adjustments:", text: "Service Canada adjusts OAS and GIS quarterly and publishes CPP maximums each January. Refer to the links above for current figures." },
+              { label: "When a spouse moves into care:", text: "couples living apart for health reasons may each be assessed as single for GIS purposes, which often increases the benefit. Service Canada should be notified." },
+              { label: "Canada Groceries and Essentials Benefit", text: "(formerly the GST/HST credit): paid quarterly to low-income tax filers; amounts increased by 25% from July 2026. Refer to the CRA website for current amounts." },
             ]}
           />
         </Section>
@@ -542,7 +542,7 @@ export default function PayingForCarePage() {
         <Section
           id="veterans"
           title="Veterans"
-          lead="If the person (or their late spouse) served in the Canadian Armed Forces, the RCMP or in wartime, call Veterans Affairs Canada (VAC) at 1-866-522-2122 before paying privately: VAC can fund care from the provider of the family's choice."
+          lead="If the person (or their late spouse) served in the Canadian Armed Forces, the RCMP or in wartime, contact Veterans Affairs Canada (VAC) at 1-866-522-2122 before paying privately. VAC may fund care from a provider of the family's choice."
         >
           <InfoTable
             headers={["Veterans Independence Program (VIP) service", "2026 maximum"]}
@@ -562,8 +562,8 @@ export default function PayingForCarePage() {
           </SourceNote>
           <Points
             items={[
-              { label: "Free choice of provider:", text: <>{"VIP funds services from the provider you choose; regulated health services must come from a provider regulated in BC ("}<A href="https://veterans.gc.ca/en/housing-and-home-life/help-home/veterans-independence-program">VAC</A>{")."}</> },
-              { label: "Nursing foot care:", text: <>{"VAC pays for nursing foot care with pre-approval under its Treatment Benefits program ("}<A href="https://veterans.gc.ca/en/node/721344">VAC nursing services policy</A>{")."}</> },
+              { label: "Free choice of provider:", text: <>{"VIP funds services from a provider of the recipient's choosing; regulated health services must be delivered by a provider regulated in BC ("}<A href="https://veterans.gc.ca/en/housing-and-home-life/help-home/veterans-independence-program">VAC</A>{")."}</> },
+              { label: "Nursing foot care:", text: <>{"VAC funds nursing foot care, subject to pre-approval, under its Treatment Benefits program ("}<A href="https://veterans.gc.ca/en/node/721344">VAC nursing services policy</A>{")."}</> },
               { label: "Other VAC help:", text: "Attendance Allowance for personal care needs, and funding toward intermediate or chronic long-term care for eligible veterans." },
             ]}
           />
@@ -573,20 +573,20 @@ export default function PayingForCarePage() {
         <Section
           id="insurance"
           title="Insurance and other payers"
-          lead="Before paying out of pocket, check whether someone else is already obliged to pay: families often miss policies and programs they already have."
+          lead="Before paying privately, determine whether another party is already responsible for the cost. Families frequently overlook existing policies and programs."
         >
           <Points
             items={[
               { label: "Car crash injuries (ICBC):", text: <>{"under Enhanced Care, ICBC funds homemaking and attendant care for people injured in a crash. Approved Recovery Network providers bill ICBC directly at $39/hour for homemaking and $43/hour for attendant care ("}<A href="https://www.partners.icbc.com/health-services/providers/personal-care-assistance-providers">ICBC</A>{")."}</> },
               { label: "Work injuries (WorkSafeBC):", text: <>{"covers care, including foot care nursing, for accepted claims ("}<A href="https://www.worksafebc.com/en/health-care-providers/rehabilitation/foot-care-services">WorkSafeBC</A>{")."}</> },
               { label: "Palliative care at home:", text: <>{"BC Palliative Care Benefits covers approved medications and supplies, and there is no charge for home support for people enrolled; a doctor or nurse practitioner registers the patient ("}<A href="https://www2.gov.bc.ca/gov/content/health/accessing-health-care/home-community-care/care-options-and-cost/end-of-life-care">BC end-of-life care</A>{")."}</> },
-              { label: "Workplace and retiree health plans:", text: "many extended health plans reimburse private nursing, foot care, physiotherapy, equipment or home care with a doctor's note. Check the parent's retiree plan and the family members' own plans." },
-              { label: "Private long-term care insurance and critical illness policies:", text: "look through old policies and bank or credit card insurance. Long-term care policies usually pay a set amount per day or month once the person needs help with daily activities." },
+              { label: "Workplace and retiree health plans:", text: "many extended health plans reimburse private nursing, foot care, physiotherapy, equipment or home care with a physician's note. Review the parent's retiree plan as well as family members' own plans." },
+              { label: "Private long-term care insurance and critical illness policies:", text: "review older policies, as well as insurance attached to bank accounts or credit cards. Long-term care policies typically pay a fixed daily or monthly amount once the insured person requires assistance with daily activities." },
               { label: "EI caregiving benefits for working family members:", text: <>{"up to 15 weeks for a critically ill adult and up to 26 weeks of compassionate care for end-of-life care, at 55% of earnings to a weekly maximum ($749 for claims from late December 2026). Weeks can be shared among family members ("}<A href="https://www.canada.ca/en/services/benefits/ei/family-caregiver-adults.html">EI caregiving benefits</A>{")."}</> },
             ]}
           />
           <p className="text-base leading-relaxed text-gray-700">
-            {"After any insurer reimburses part of a cost, only the unreimbursed part can be claimed as a medical expense."}
+            {"Where an insurer reimburses part of a cost, only the unreimbursed portion may be claimed as a medical expense."}
           </p>
         </Section>
 
@@ -594,17 +594,17 @@ export default function PayingForCarePage() {
         <Section
           id="home"
           title="Using the home"
-          lead="For many families the house is the largest asset. Use the lowest-cost options first: the home owner grant, then property tax deferment, then a line of credit, and a reverse mortgage or sale only when the numbers have been compared."
+          lead="For many families, the home is the largest asset. Lower-cost options should be considered first: the home owner grant, then property tax deferment, then a line of credit, with a reverse mortgage or sale considered only after the options have been compared."
         >
           <div className="rounded-xl border border-[#C79A2B]/40 bg-[#FBF7EC] p-4 text-base leading-relaxed text-gray-700">
             <strong className="text-[#1D2D44]">{"Disclosure:"}</strong>{" "}
-            {"the author is a mortgage broker and can be paid by a lender for arranging a mortgage, line of credit or reverse mortgage. Compare offers and get independent advice."}
+            {"the author is a mortgage broker and may be compensated by a lender for arranging a mortgage, line of credit or reverse mortgage. Compare offers and obtain independent advice."}
           </div>
 
           <InfoTable
             headers={["Option", "Key facts for 2027", "Best when"]}
             rows={[
-              ["Home owner grant", "Seniors 65+, veterans and people with disabilities in Metro Vancouver and the Fraser Valley get up to $845 off property tax; regular grant $570 (all of BC from January 1, 2027). 2026 threshold: homes assessed at $2,075,000 or less get the full grant. Apply every year by December 31", "Always; it is free"],
+              ["Home owner grant", "Seniors 65+, veterans and people with disabilities in Metro Vancouver and the Fraser Valley receive up to $845 off property tax; the regular grant is $570 (all of BC from January 1, 2027). 2026 threshold: homes assessed at $2,075,000 or less receive the full grant. Applications are due each year by December 31", "In all cases; there is no cost"],
               ["Low income grant supplement", "For seniors whose home is over the threshold and whose household net income is $32,000 or less; usually $845", "High-value home, low income"],
               ["Property tax deferment (regular program)", "Age 55+, surviving spouse or person with disabilities; 25% minimum equity. Taxes deferred for 2026 onward accrue compound interest at prime plus 2%, compounded monthly (simple interest at prime minus 2% for 2025 and earlier). $60 first application fee, $10 per renewal", "Cash flow is tight and the family plans to keep the home"],
               ["Home equity line of credit (HELOC)", "Lower rate than a reverse mortgage, but needs income to qualify and monthly interest payments", "Someone has steady income to carry the payments"],
@@ -629,10 +629,10 @@ export default function PayingForCarePage() {
           </SourceNote>
           <Points
             items={[
-              { label: "Deferment may change in 2027:", text: "the new BC government promised during the 2026 election to reverse the 2026 interest changes. Check the current rules before renewing (1-888-355-2700)." },
+              { label: "Deferment may change in 2027:", text: "the new BC government committed during the 2026 election to reversing the 2026 interest changes. Confirm the current rules before renewing (1-888-355-2700)." },
               { label: "Reverse mortgages and benefits:", text: "money from a reverse mortgage does not affect OAS or GIS, according to the Financial Consumer Agency of Canada." },
-              { label: "Compare total cost:", text: "a reverse mortgage can absorb a large share of equity over 10 to 15 years. Get a written projection, involve the family, and expect the lender to require independent legal advice." },
-              { label: "Grant threshold:", text: "the province announces the new home owner grant threshold each January." },
+              { label: "Compare total cost:", text: "a reverse mortgage can consume a substantial share of home equity over 10 to 15 years. Obtain a written projection, involve the family, and expect the lender to require independent legal advice." },
+              { label: "Grant threshold:", text: "the province announces the home owner grant threshold each January." },
             ]}
           />
         </Section>
@@ -641,30 +641,30 @@ export default function PayingForCarePage() {
         <Section
           id="legal"
           title="Legal planning"
-          lead="Put legal authority in place while the person can still sign: with dementia, a family that waits may need a court guardianship application before anyone can manage money or the home."
+          lead="Legal authority should be established while the person still has capacity. If a person with dementia loses capacity first, the family may need to apply to court for guardianship before anyone can manage their finances or home."
         >
           <Points
             items={[
               { label: "Enduring power of attorney", text: "(Power of Attorney Act): names someone to manage financial and legal affairs, including after the person loses capacity. Needed to apply for benefits, deal with banks, or arrange a reverse mortgage or sale on the person's behalf." },
               { label: "Representation agreement", text: "(Representation Agreement Act): names someone to make health and personal care decisions. A section 7 agreement covers routine finances and health care and can often be made even when capacity is reduced; a section 9 agreement gives broader powers and needs full capacity." },
-              { label: "Advance directive and advance care plan:", text: "written instructions on medical treatment, shared with the doctor and family." },
-              { label: "Register the documents", text: "with the Nidus Personal Planning Registry so hospitals and banks can find them: 604-408-7414, nidus.ca." },
+              { label: "Advance directive and advance care plan:", text: "written instructions regarding medical treatment, to be shared with the person's physician and family." },
+              { label: "Register the documents", text: "with the Nidus Personal Planning Registry so that hospitals and financial institutions can locate them: 604-408-7414, nidus.ca." },
               { label: "Free help:", text: <>{"Seniors First BC offers free legal advice to eligible low-income adults 55+, including help preparing powers of attorney and representation agreements; it holds clinics at the Newton Seniors Centre in Surrey ("}<A href="https://seniorsfirstbc.ca/get-help/">Seniors First BC</A>{")."}</> },
-              { label: "Financial abuse:", text: <>{"if money is going missing or someone is pressuring an older adult, call the Seniors Abuse and Information Line (SAIL): 604-437-1940 or 1-866-437-1940, 8 a.m. to 8 p.m. weekdays and 10 a.m. to 5:30 p.m. weekends ("}<A href="https://seniorsfirstbc.ca/?p=66">SAIL</A>{"). In an emergency, call 911."}</> },
+              { label: "Financial abuse:", text: <>{"if money is going missing or an older adult is being pressured, contact the Seniors Abuse and Information Line (SAIL): 604-437-1940 or 1-866-437-1940, 8 a.m. to 8 p.m. weekdays and 10 a.m. to 5:30 p.m. weekends ("}<A href="https://seniorsfirstbc.ca/?p=66">SAIL</A>{"). In an emergency, call 911."}</> },
             ]}
           />
           <p className="text-base leading-relaxed text-gray-700">
-            {"For powers of attorney and representation agreements, have a lawyer or notary confirm the right document for your situation."}
+            {"A lawyer or notary should confirm the appropriate documents for your circumstances."}
           </p>
         </Section>
 
         {/* ── Contact ── */}
         <section className="my-4 rounded-2xl bg-[#1D2D44] p-6 text-center lg:p-10">
           <h2 className="mb-3 text-2xl font-bold text-white lg:text-3xl">
-            {"Questions about using your home to pay for care?"}
+            {"Questions about using your home to fund care?"}
           </h2>
           <p className="mx-auto mb-6 max-w-2xl text-base leading-relaxed text-gray-200">
-            {"Call or email for a free, no-pressure conversation. If borrowing isn't the right answer for your family, I'll tell you."}
+            {"Call or email to arrange a free, no-obligation consultation. If borrowing is not the right solution for your family, I will say so."}
           </p>
           <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
             <a
