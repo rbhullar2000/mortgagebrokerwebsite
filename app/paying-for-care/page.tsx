@@ -288,7 +288,7 @@ export default function PayingForCarePage() {
                 },
                 {
                   label: "Author disclosure:",
-                  text: "Rob Bhullar is a licensed mortgage broker with BRX Mortgage Inc. and owns Wellstone Living Inc., a home care agency.",
+                  text: "Rob Bhullar is a licensed mortgage broker with BRX Mortgage Inc.",
                 },
                 {
                   label: "Not advice:",
